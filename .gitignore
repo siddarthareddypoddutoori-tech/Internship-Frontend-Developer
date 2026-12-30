@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables
+.env
+*.env.local
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime enrollment data
+backend/data/enrollments.json
+backend/data/*.tmp
+
+# Logs
+*.log
