@@ -1,0 +1,2 @@
+# No third-party packages required — built cleanly with Python standard library.
+# Render installs this file automatically during Python Web Service builds.
